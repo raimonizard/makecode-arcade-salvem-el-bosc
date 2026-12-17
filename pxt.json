@@ -15,7 +15,6 @@
         "tilemap.g.ts",
         "images.g.jres",
         "images.g.ts",
-        "pxt.json",
         "main.py",
         "tutorial-info-cache.json"
     ],
@@ -23,7 +22,7 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "1.12.57",
+        "target": "4.1.34",
         "targetId": "arcade"
     },
     "supportedTargets": [

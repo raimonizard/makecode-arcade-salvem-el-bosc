@@ -46,6 +46,27 @@
         ],
         "displayName": "level1"
     },
+    "airport1": {
+        "id": "airport1",
+        "mimeType": "application/mkcd-tilemap",
+        "data": "MTAxMDAwMDkwMDBiMGMwYjBjMGIwYzBiMGMwYjBjMGIwYzBiMGMwYjBjMDgwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDcwODA5MDkwOTA5MDkwMTA5MDkwMTA5MDkwOTA5MDkwNzA4MDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjA3MDgwMTBhMGEwMTBhMGEwMTAxMGEwOTAxMGEwMTBhMDcwODAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwNzA4MDYwYTAxMDYwYTAxMGEwMTAxMDYwYTA2MDYwMTA3MDgwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDcwNTA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwMzAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA==",
+        "tileset": [
+            "myTiles.transparency16",
+            "sprites.castle.tileGrass2",
+            "sprites.vehicle.roadHorizontal",
+            "sprites.skillmap.islandTile8",
+            "sprites.skillmap.islandTile7",
+            "sprites.skillmap.islandTile6",
+            "sprites.skillmap.islandTile4",
+            "sprites.skillmap.islandTile5",
+            "sprites.skillmap.islandTile3",
+            "sprites.castle.tileGrass1",
+            "sprites.castle.tileGrass3",
+            "sprites.castle.saplingOak",
+            "sprites.castle.saplingPine"
+        ],
+        "displayName": "airport"
+    },
     "level14": {
         "id": "level14",
         "mimeType": "application/mkcd-tilemap",
@@ -70,27 +91,6 @@
             "myTiles.tile3"
         ],
         "displayName": "level2"
-    },
-    "airport1": {
-        "id": "airport1",
-        "mimeType": "application/mkcd-tilemap",
-        "data": "MTAxMDAwMDkwMDBiMGMwYjBjMGIwYzBiMGMwYjBjMGIwYzBiMGMwYjBjMDgwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDcwODA5MDkwOTA5MDkwMTA5MDkwMTA5MDkwOTA5MDkwNzA4MDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjA3MDgwMTBhMGEwMTBhMGEwMTAxMGEwOTAxMGEwMTBhMDcwODAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwNzA4MDYwYTAxMDYwYTAxMGEwMTAxMDYwYTA2MDYwMTA3MDgwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDIwMjAyMDcwNTA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwNDA0MDQwMzAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMA==",
-        "tileset": [
-            "myTiles.transparency16",
-            "sprites.castle.tileGrass2",
-            "sprites.vehicle.roadHorizontal",
-            "sprites.skillmap.islandTile8",
-            "sprites.skillmap.islandTile7",
-            "sprites.skillmap.islandTile6",
-            "sprites.skillmap.islandTile4",
-            "sprites.skillmap.islandTile5",
-            "sprites.skillmap.islandTile3",
-            "sprites.castle.tileGrass1",
-            "sprites.castle.tileGrass3",
-            "sprites.castle.saplingOak",
-            "sprites.castle.saplingPine"
-        ],
-        "displayName": "airport"
     },
     "*": {
         "mimeType": "image/x-mkcd-f4",
